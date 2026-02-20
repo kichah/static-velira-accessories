@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Zahra Amazigh Pendant - Velira</title>
+    <meta name="description"
+        content="Handcrafted in Algeria, the Zahra Amazigh Pendant represents traditional craftsmanship.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=El+Messiri:wght@400..700&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Embla (if needed for related products later) -->
+    <script src="https://unpkg.com/embla-carousel/embla-carousel.umd.js"></script>
+</head>
+
+<body class="product-page">
+
+    <!-- Header / Nav -->
+    <header id="main-header">
+        <nav class="navbar">
+            <div class="nav-left">
+                <a href="index.html" class="logo">
+                    <img src="assets/Navbar_logo.webp" alt="Velira Home of Silver">
+                </a>
+            </div>
+            <div class="nav-center">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact-us.html">Contact Us</a></li>
+                    <li class="mobile-only search-item">
+                        <form class="mobile-search-form" role="search">
+                            <input type="search" class="mobile-search-input" placeholder="Search products...">
+                            <button type="submit" class="mobile-search-btn" aria-label="Search">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                </svg>
+                            </button>
+                        </form>
+                    </li>
+                </ul>
+            </div>
+            <div class="nav-right">
+                <div class="header-search-expandable mobile-hide">
+                    <form class="search-form" role="search">
+                        <input type="search" id="product-search" class="search-input" placeholder="Search products..."
+                            autocomplete="off" />
+                        <button type="button" class="search-icon-btn" aria-label="Search">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                        </button>
+                    </form>
+                    <div id="search-results" class="search-results"></div>
+                </div>
+
+                <a href="#" class="nav-lang">EN</a>
+                <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Product Hero Section -->
+    <section class="product-hero section-spacing">
+        <div class="container grid-product">
+            <!-- Gallery -->
+            <div class="product-gallery">
+                <div class="gallery-thumbnails">
+                    <img src="assets/product_img/tofi05_product_shot_of_silver_necklace_with_a_background_of_o_86091768-b396-474f-a4f2-32457b91fd2f_0.png"
+                        alt="Thumbnail 1" class="thumb active" onclick="changeImage(this)">
+                    <img src="assets/product_img/tofi05_product_shot_of_silver_necklace_with_a_background_of_o_86091768-b396-474f-a4f2-32457b91fd2f_2.png"
+                        alt="Thumbnail 2" class="thumb" onclick="changeImage(this)">
+                    <img src="assets/product_img/tofi05_product_shot_of_silver_necklace_with_a_background_of_o_0387c021-903a-4ebb-974a-85eea10be5cc_3.png"
+                        alt="Thumbnail 3" class="thumb" onclick="changeImage(this)">
+                    <img src="assets/product_img/tofi05_httpss.mj.runodw4pBGBMHU_Product_shot_of_a_silver_watc_2ed8af4a-96cb-4234-bf20-c6de7b12c232_2.png"
+                        alt="Thumbnail 4" class="thumb" onclick="changeImage(this)">
+                </div>
+                <div class="gallery-main">
+                    <img src="assets/product_img/tofi05_product_shot_of_silver_necklace_with_a_background_of_o_86091768-b396-474f-a4f2-32457b91fd2f_0.png"
+                        id="main-product-img" alt="The Zahra Amazigh Pendant">
+                </div>
+            </div>
+
+            <!-- Product Info -->
+            <div class="product-info-col">
+                <nav class="breadcrumbs">
+                    <a href="index.html">Home</a> / <a href="#">Necklaces</a> / <span>The Zahra Silver Pendant</span>
+                </nav>
+
+                <h1 class="product-title">The Zahra Amazigh Pendant</h1>
+                <p class="product-price">28,000 DA</p>
+
+                <!-- Checkout Form -->
+                <form class="product-form">
+                    <div class="form-group">
+                        <label for="full-name">Full Name</label>
+                        <input type="text" id="full-name" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="05XXXXXXXX" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="province">Province (Wilaya)</label>
+                            <select id="province" required>
+                                <option value="" disabled selected>Select Wilaya</option>
+                                <option value="16">16 - Algiers</option>
+                                <option value="31">31 - Oran</option>
+                                <!-- Add more as needed -->
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="state">City (Commune)</label>
+                            <select id="state" required>
+                                <option value="" disabled selected>Select City</option>
+                                <!-- Populated dynamically or static list -->
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary full-width" style="margin-top: 16px;">ORDER NOW - Pay
+                        on Delivery</button>
+                </form>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Details Accordion Section (Dark) -->
+    <section class="product-details-section">
+        <div class="container small-container">
+            <div class="accordion-item">
+                <button class="accordion-header active">
+                    The Story & Craftsmanship
+                    <span class="icon">-</span>
+                </button>
+                <div class="accordion-content" style="display: block;">
+                    <p>Kabyle inspiration of The Zahra Amazigh Pendant evalnent our traditional Algerian, and the
+                        effectively laowthm associated with traditional spidy anc and orrers altermation, include
+                        traditional permannt alhenion in abutmance.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    Materials & Dimensions
+                    <span class="icon">+</span>
+                </button>
+                <div class="accordion-content">
+                    <p>Details about materials...</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    Silver Care Guide
+                    <span class="icon">+</span>
+                </button>
+                <div class="accordion-content">
+                    <p>Details about silver care...</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    Shipping & Returns in Algeria
+                    <span class="icon">+</span>
+                </button>
+                <div class="accordion-content">
+                    <p>Details about shipping...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <!-- Footer content -->
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="assets/logo.webp" alt="Velira Home of Silver">
+                    <p>Make sure to check our latest collection.</p>
+                    <div class="socials">
+                        <!-- Social Icons -->
+                    </div>
+                </div>
+                <div class="footer_links">
+                    <div class="footer-links">
+                        <h4>About Us</h4>
+                        <ul>
+                            <li><a href="#">Our Story</a></li>
+                            <li><a href="#">Materials</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Help</h4>
+                        <ul>
+                            <li><a href="#">Terms & Conditions</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Shipping & Returns</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Join Our Newsletter</h4>
+                    <form>
+                        <input type="email" placeholder="Your Email">
+                        <button type="submit">→</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Velira. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Simple distinct script for this page, or move to script.js
+        function changeImage(thumb) {
+            document.getElementById('main-product-img').src = thumb.src;
+            document.querySelectorAll('.thumb').forEach(t => t.classList.remove('active'));
+            thumb.classList.add('active');
+        }
+    </script>
+</body>
+
+</html>

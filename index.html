@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Velira - The Art of Algerian Silver</title>
+    <meta
+      name="description"
+      content="Refined, authentic, and emotionally resonant. Welcome to the home of silver based in Algeria."
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=El+Messiri:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Embla Carousel -->
+    <script src="https://unpkg.com/embla-carousel/embla-carousel.umd.js"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- Header / Nav -->
+    <header id="main-header">
+      <nav class="navbar">
+        <div class="nav-left">
+          <a href="index.html" class="logo">
+            <img src="assets/Navbar_logo.webp" alt="Velira Home of Silver" />
+          </a>
+        </div>
+        <div class="nav-center">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact-us.html">Contact Us</a></li>
+            <li class="mobile-only search-item">
+              <form class="mobile-search-form" role="search">
+                <input
+                  type="search"
+                  class="mobile-search-input"
+                  placeholder="Search products..."
+                />
+                <button
+                  type="submit"
+                  class="mobile-search-btn"
+                  aria-label="Search"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                </button>
+              </form>
+            </li>
+          </ul>
+        </div>
+        <div class="nav-right">
+          <div class="header-search-expandable mobile-hide">
+            <form class="search-form" role="search">
+              <input
+                type="search"
+                id="product-search"
+                class="search-input"
+                placeholder="Search products..."
+                autocomplete="off"
+              />
+              <button type="button" class="search-icon-btn" aria-label="Search">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+              </button>
+            </form>
+            <div id="search-results" class="search-results"></div>
+          </div>
+          <a href="#" class="nav-icon" aria-label="Cart">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path
+                d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
+              ></path>
+            </svg>
+          </a>
+          <a href="#" class="nav-lang">EN</a>
+          <button class="mobile-menu-btn" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg">
+        <img src="assets/hero_section.png" alt="Hero Background" />
+      </div>
+      <div class="hero-content container">
+        <h1 class="hero-title fade-in-up">The Art of<br />Algerian Silver</h1>
+        <p class="hero-subtitle fade-in-up delay-1">
+          Refined, authentic, and emotionally resonant. Welcome to the home of
+          silver—where timeless craftsmanship meets contemporary aspiration.
+        </p>
+        <a href="#" class="btn btn-primary fade-in-up delay-2"
+          >Explore Collection</a
+        >
+      </div>
+    </section>
+
+    <!-- Categories Carousel -->
+    <section id="categories" class="categories-section">
+      <div class="container relative">
+        <h2
+          class="section-title text-center"
+          style="margin-bottom: 40px; color: var(--color-bright-snow)"
+        >
+          Check our categories
+        </h2>
+        <div class="embla categories-embla">
+          <div class="embla__container">
+            <!-- Original 5 Cards -->
+            <div class="embla__slide">
+              <div class="cat-card">
+                <a href="single-page.html" class="cat-link"
+                  ><img src="assets/cat/Necklaces.webp" alt="Necklaces"
+                /></a>
+                <h3>Necklaces</h3>
+                <a href="single-page.html" class="btn btn-ghost">Shop Now</a>
+              </div>
+            </div>
+            <div class="embla__slide">
+              <div class="cat-card">
+                <a href="#single-page.html" class="cat-link"
+                  ><img src="assets/cat/Earrings.webp" alt="Earrings"
+                /></a>
+                <h3>Earrings</h3>
+                <a href="single-page.html" class="btn btn-ghost">Shop Now</a>
+              </div>
+            </div>
+            <div class="embla__slide">
+              <div class="cat-card">
+                <a href="#" class="cat-link"
+                  ><img src="assets/cat/rings.webp" alt="Rings"
+                /></a>
+                <h3>Rings</h3>
+                <a href="#" class="btn btn-ghost">Shop Now</a>
+              </div>
+            </div>
+            <div class="embla__slide">
+              <div class="cat-card">
+                <a href="#" class="cat-link"
+                  ><img src="assets/cat/bracelets.webp" alt="Bracelets"
+                /></a>
+                <h3>Bracelets</h3>
+                <a href="#" class="btn btn-ghost">Shop Now</a>
+              </div>
+            </div>
+            <div class="embla__slide">
+              <div class="cat-card">
+                <a href="#" class="cat-link"
+                  ><img src="assets/cat/watches.webp" alt="Watches"
+                /></a>
+                <h3>Watches</h3>
+                <a href="#" class="btn btn-ghost">Shop Now</a>
+              </div>
+            </div>
+            <!-- Duplicated Cards for smooth looping -->
+            <div class="embla__slide">
+              <div class="cat-card">
+                <a href="#" class="cat-link"
+                  ><img src="assets/cat/Necklaces.webp" alt="Necklaces"
+                /></a>
+                <h3>Necklaces</h3>
+                <a href="#" class="btn btn-ghost">Shop Now</a>
+              </div>
+            </div>
+            <div class="embla__slide">
+              <div class="cat-card">
+                <a href="#" class="cat-link"
+                  ><img src="assets/cat/Earrings.webp" alt="Earrings"
+                /></a>
+                <h3>Earrings</h3>
+                <a href="#" class="btn btn-ghost">Shop Now</a>
+              </div>
+            </div>
+            <div class="embla__slide">
+              <div class="cat-card">
+                <a href="#" class="cat-link"
+                  ><img src="assets/cat/rings.webp" alt="Rings"
+                /></a>
+                <h3>Rings</h3>
+                <a href="#" class="btn btn-ghost">Shop Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engagement Rings -->
+    <section id="engagement" class="engagement-section section-spacing">
+      <div class="container grid-2-cols">
+        <div class="engagement-text">
+          <h2>Custom Engagements<br />Engraved Rings</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur. Odio rhoncus risus elit nunc
+            massa bibendum. Scelerisque velit sed faucibus volutpat.
+          </p>
+          <a href="#" class="btn btn-secondary">View Collection</a>
+        </div>
+        <div class="embla engagement-embla">
+          <div class="embla__container">
+            <!-- Using product_shots for placeholders -->
+            <div class="embla__slide">
+              <div class="product-card">
+                <div class="card-img-wrapper">
+                  <span class="badge">New</span>
+                  <img
+                    src="assets/product_shots/tofi05_products_shot_engagements_silver_rings_with_no_backgro_97a33eee-c0c7-4212-92dd-d16fec8fa066_0.png"
+                    alt="Engagement Ring"
+                  />
+                </div>
+                <div class="card-info">
+                  <h4>Pearl Studs</h4>
+                  <span class="price">190$</span>
+                </div>
+              </div>
+            </div>
+            <div class="embla__slide">
+              <div class="product-card">
+                <div class="card-img-wrapper">
+                  <img
+                    src="assets/product_shots/tofi05_products_shot_engagements_silver_rings_with_no_backgro_97a33eee-c0c7-4212-92dd-d16fec8fa066_1.png"
+                    alt="Engagement Ring"
+                  />
+                </div>
+                <div class="card-info">
+                  <h4>Pearl Studs</h4>
+                  <span class="price">190$</span>
+                </div>
+              </div>
+            </div>
+            <div class="embla__slide">
+              <div class="product-card">
+                <div class="card-img-wrapper">
+                  <span class="badge">HOT</span>
+                  <img
+                    src="assets/product_shots/tofi05_products_shot_engagements_silver_rings_with_no_backgro_97a33eee-c0c7-4212-92dd-d16fec8fa066_0.png"
+                    alt="Engagement Ring"
+                  />
+                </div>
+                <div class="card-info">
+                  <h4>Pearl Studs</h4>
+                  <span class="price">190$</span>
+                </div>
+              </div>
+            </div>
+            <div class="embla__slide">
+              <div class="product-card">
+                <div class="card-img-wrapper">
+                  <img
+                    src="assets/product_shots/tofi05_products_shot_engagements_silver_rings_with_no_backgro_97a33eee-c0c7-4212-92dd-d16fec8fa066_1.png"
+                    alt="Engagement Ring"
+                  />
+                </div>
+                <div class="card-info">
+                  <h4>Pearl Studs</h4>
+                  <span class="price">190$</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Best Selling -->
+    <section id="best-selling" class="best-selling-section section-spacing">
+      <div class="container">
+        <div class="section-header">
+          <h2>Best Selling Products</h2>
+          <div class="carousel-nav">
+            <button class="nav-btn prev"><</button>
+            <button class="nav-btn next">></button>
+          </div>
+        </div>
+        <div class="embla bestselling-embla">
+          <div class="embla__container">
+            <div class="embla__slide">
+              <div class="product-card">
+                <div class="card-img-wrapper">
+                  <span class="badge">New</span>
+                  <img
+                    src="assets/product_shots/tofi05_product_shot_of_silver_necklace_with_a_background_of_o_0387c021-903a-4ebb-974a-85eea10be5cc_3.png"
+                    alt="Silver Necklace"
+                  />
+                </div>
+                <div class="card-info">
+                  <h4>Pearl Studs</h4>
+                  <span class="price">190$</span>
+                </div>
+              </div>
+            </div>
+            <div class="embla__slide">
+              <div class="product-card">
+                <div class="card-img-wrapper">
+                  <span class="badge" style="background: var(--color-rose-wood)"
+                    >33% off</span
+                  >
+                  <img
+                    src="assets/product_shots/tofi05_httpss.mj.runwDuREu1e7w0_Product_shot_of_silver_bracel_7902598c-9053-41c8-9761-586462004807_2.png"
+                    alt="Silver Bracelet"
+                  />
+                </div>
+                <div class="card-info">
+                  <h4>Pearl Studs</h4>
+                  <span class="price"
+                    ><del style="color: var(--color-silver); margin-right: 8px"
+                      >285$</del
+                    >190$</span
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="embla__slide">
+              <div class="product-card">
+                <div class="card-img-wrapper">
+                  <span class="badge">HOT</span>
+                  <img
+                    src="assets/product_shots/tofi05_httpss.mj.runodw4pBGBMHU_Product_shot_of_a_silver_watc_2ed8af4a-96cb-4234-bf20-c6de7b12c232_2.png"
+                    alt="Silver Watch"
+                  />
+                </div>
+                <div class="card-info">
+                  <h4>Pearl Studs</h4>
+                  <span class="price">190$</span>
+                </div>
+              </div>
+            </div>
+            <div class="embla__slide">
+              <div class="product-card">
+                <div class="card-img-wrapper">
+                  <span class="badge">New</span>
+                  <img
+                    src="assets/product_shots/tofi05_product_shot_of_silver_necklace_with_a_background_of_o_0387c021-903a-4ebb-974a-85eea10be5cc_3.png"
+                    alt="Silver Necklace"
+                  />
+                </div>
+                <div class="card-info">
+                  <h4>Pearl Studs</h4>
+                  <span class="price">190$</span>
+                </div>
+              </div>
+            </div>
+            <div class="embla__slide">
+              <div class="product-card">
+                <div class="card-img-wrapper">
+                  <span class="badge">New</span>
+                  <img
+                    src="assets/product_shots/tofi05_httpss.mj.runwDuREu1e7w0_Product_shot_of_silver_bracel_7902598c-9053-41c8-9761-586462004807_2.png"
+                    alt="Silver Bracelet"
+                  />
+                </div>
+                <div class="card-info">
+                  <h4>Pearl Studs</h4>
+                  <span class="price">190$</span>
+                </div>
+              </div>
+            </div>
+            <div class="embla__slide">
+              <div class="product-card">
+                <div class="card-img-wrapper">
+                  <span class="badge">HOT</span>
+                  <img
+                    src="assets/product_shots/tofi05_httpss.mj.runodw4pBGBMHU_Product_shot_of_a_silver_watc_2ed8af4a-96cb-4234-bf20-c6de7b12c232_2.png"
+                    alt="Silver Watch"
+                  />
+                </div>
+                <div class="card-info">
+                  <h4>Pearl Studs</h4>
+                  <span class="price">190$</span>
+                </div>
+              </div>
+            </div>
+            <div class="embla__slide">
+              <div class="product-card">
+                <div class="card-img-wrapper">
+                  <span class="badge">New</span>
+                  <img
+                    src="assets/product_shots/tofi05_product_shot_of_silver_necklace_with_a_background_of_o_0387c021-903a-4ebb-974a-85eea10be5cc_3.png"
+                    alt="Silver Necklace"
+                  />
+                </div>
+                <div class="card-info">
+                  <h4>Pearl Studs</h4>
+                  <span class="price">190$</span>
+                </div>
+              </div>
+            </div>
+            <div class="embla__slide">
+              <div class="product-card">
+                <div class="card-img-wrapper">
+                  <span class="badge" style="background: var(--color-rose-wood)"
+                    >33% off</span
+                  >
+                  <img
+                    src="assets/product_shots/tofi05_httpss.mj.runwDuREu1e7w0_Product_shot_of_silver_bracel_7902598c-9053-41c8-9761-586462004807_2.png"
+                    alt="Silver Bracelet"
+                  />
+                </div>
+                <div class="card-info">
+                  <h4>Pearl Studs</h4>
+                  <span class="price"
+                    ><del style="color: var(--color-silver); margin-right: 8px"
+                      >285$</del
+                    >190$</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust / Heritage (3 columns?) User said 2 grid cols: text left, video right -->
+    <section id="heritage" class="heritage-section section-spacing">
+      <div class="container grid-2-cols">
+        <div class="heritage-text">
+          <h2>Custom Watches<br />and Bracelets</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur. Odio rhoncus risus elit nunc
+            massa bibendum.
+          </p>
+          <a href="#" class="btn btn-secondary">Shop Now</a>
+        </div>
+        <div class="heritage-video">
+          <div class="video-placeholder"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Badges Grid -->
+    <section id="features" class="features-section section-spacing">
+      <div class="container">
+        <div class="features-grid">
+          <!-- 4 Cards -->
+          <div class="feature-card">
+            <img src="assets/badgets/quality.png" alt="Quality 925 Silver" />
+            <h3>Quality 925 Silver</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </div>
+          <div class="feature-card">
+            <img
+              src="assets/badgets/58 wilaya delivery.webp"
+              alt="Delivery 58 Wilaya"
+            />
+            <h3>Delivery 58 Wilaya</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </div>
+          <div class="feature-card">
+            <img
+              src="assets/badgets/cash on delivery.webp"
+              alt="Cash on Delivery"
+            />
+            <h3>Cash on Delivery</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </div>
+          <div class="feature-card">
+            <img src="assets/badgets/easy return.webp" alt="Easy Return" />
+            <h3>Easy Return</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+      <div class="container">
+        <!-- Footer content -->
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="assets/logo.webp" alt="Velira Home of Silver" />
+            <p>Make sure to check our latest collection.</p>
+            <div class="socials">
+              <!-- Social Icons -->
+            </div>
+          </div>
+          <div class="footer_links">
+            <div class="footer-links">
+              <h4>About Us</h4>
+              <ul>
+                <li><a href="#">Our Story</a></li>
+                <li><a href="#">Materials</a></li>
+                <li><a href="#">Contact Us</a></li>
+              </ul>
+            </div>
+            <div class="footer-links">
+              <h4>Help</h4>
+              <ul>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Shipping & Returns</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer-newsletter">
+            <h4>Join Our Newsletter</h4>
+            <form>
+              <input type="email" placeholder="Your Email" />
+              <button type="submit">→</button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Velira. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
